@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+    <data>
+        <variable
+            name="viewmodelvar"
+            type="com.example.kabaddicounterapp.ScoreViewModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/centerLine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <TextView
+            android:id="@+id/TeamA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team A"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textSize="45sp"
+            android:layout_marginTop="150dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/centerLine"
+            />
+
+        <TextView
+            android:id="@+id/ScoreA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="@{String.valueOf(viewmodelvar.countA)}"
+            android:textSize="50sp"
+            app:layout_constraintEnd_toStartOf="@id/centerLine"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/TeamA" />
+        <Button
+            android:id="@+id/Plus1A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1"
+            app:layout_constraintTop_toBottomOf="@+id/ScoreA"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/centerLine"
+            android:layout_marginTop="60dp"
+            android:textSize="30sp"
+            />
+        <Button
+            android:id="@+id/Plus2A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+2"
+            app:layout_constraintTop_toBottomOf="@+id/Plus1A"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/centerLine"
+            android:layout_marginTop="60dp"
+            android:textSize="30sp"
+            />
+
+        <TextView
+            android:id="@+id/TeamB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team B"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textSize="45sp"
+            android:layout_marginTop="150dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/centerLine"
+            />
+        <TextView
+            android:id="@+id/ScoreB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{String.valueOf(viewmodelvar.countB)}"
+            android:layout_marginTop="30dp"
+            android:textSize="50sp"
+            app:layout_constraintTop_toBottomOf="@id/TeamB"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/centerLine"
+            />
+        <Button
+            android:id="@+id/Plus1B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1"
+            app:layout_constraintTop_toBottomOf="@+id/ScoreB"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/centerLine"
+            android:layout_marginTop="60dp"
+            android:textSize="30sp"
+            />
+        <Button
+            android:id="@+id/Plus2B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+2"
+            app:layout_constraintTop_toBottomOf="@+id/Plus1B"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/centerLine"
+            android:layout_marginTop="60dp"
+            android:textSize="30sp"
+            />
+        <Button
+            android:id="@+id/Reset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/centerLine"
+            app:layout_constraintBottom_toBottomOf="parent"
+            />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
